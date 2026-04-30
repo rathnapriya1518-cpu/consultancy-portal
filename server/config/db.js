@@ -4,9 +4,11 @@ require('dotenv').config();
 
 let sequelize;
 
-if (process.env.POSTGRES_URL) {
-  // Use Vercel Postgres if available in the cloud environment
-  sequelize = new Sequelize(process.env.POSTGRES_URL, {
+const dbUrl = process.env.POSTGRES_URL || process.env.DATABASE_URL;
+
+if (dbUrl) {
+  // Use Vercel Postgres or Neon if available in the cloud environment
+  sequelize = new Sequelize(dbUrl, {
     dialect: 'postgres',
     dialectModule: require('pg'),
     logging: false,

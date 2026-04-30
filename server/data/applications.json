@@ -1,0 +1,20 @@
+[
+  {
+    "job": "10739afa-14f5-45d7-9052-6c32707770f8",
+    "applicant": "660097c9-2749-45f5-a6a1-d834e7a7a910",
+    "resumeUrl": "/uploads/resume-1777524861982.pdf",
+    "_id": "a883616b-a040-4820-a6bd-b24626e5c5ec",
+    "createdAt": "2026-04-30T04:43:02.315Z",
+    "updatedAt": "2026-04-30T05:15:00.000Z",
+    "status": "Applied"
+  },
+  {
+    "job": "bd526d9f-9982-4ac9-a948-66ccac7f8a51",
+    "applicant": "660097c9-2749-45f5-a6a1-d834e7a7a910",
+    "resumeUrl": "/uploads/resume-1777527821851.pdf",
+    "status": "Applied",
+    "_id": "61463786-0ded-440e-a436-c234e5e2ba34",
+    "createdAt": "2026-04-30T05:43:41.929Z",
+    "updatedAt": "2026-04-30T05:43:41.929Z"
+  }
+]

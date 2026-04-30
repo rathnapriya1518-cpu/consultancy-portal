@@ -1,0 +1,70 @@
+[
+  {
+    "name": "rathna",
+    "email": "rathna@gmail.com",
+    "password": "$2b$10$vdJ04PHEg4Uc77hBkgXnqeSSZhBsJ9KaH3LiLH18O1lxjEOXZIz9G",
+    "role": "admin",
+    "isActive": true,
+    "_id": "51c12f9a-bd87-4195-8c59-b5f017fb83c9",
+    "createdAt": "2026-04-29T16:52:10.912Z",
+    "updatedAt": "2026-04-29T16:52:10.912Z"
+  },
+  {
+    "name": "suresh",
+    "email": "suresh@gmail.com",
+    "password": "$2b$10$sePTJw3/53MsxarRsEVOl.PA/WwN9JgHdBRT4ZyXwV/D39oFL/Gbm",
+    "role": "student",
+    "isActive": true,
+    "_id": "660097c9-2749-45f5-a6a1-d834e7a7a910",
+    "createdAt": "2026-04-30T04:41:45.495Z",
+    "updatedAt": "2026-04-30T04:41:45.495Z"
+  },
+  {
+    "name": "naveen ",
+    "email": "sibin@gmail.com",
+    "password": "$2b$10$GnabPpS.d/Ex3.a17SCJgu.xgd9XCLtz4c0GpjKTXSF7r3wF8F8qm",
+    "role": "hr",
+    "isActive": true,
+    "_id": "3126d5c9-7226-443e-bd8e-2cd7a491b615",
+    "createdAt": "2026-04-30T06:46:31.249Z",
+    "updatedAt": "2026-04-30T06:46:31.249Z"
+  },
+  {
+    "name": "naveen",
+    "email": "sibi@gmail.com",
+    "password": "$2b$10$kUbxl.p0qNWwKLGZ3YLqGOjRHZzWoKD62kZa9FUQrxASpdkivK5WS",
+    "role": "hr",
+    "isActive": true,
+    "_id": "c77a1bf3-8c80-4356-849d-4db2ad25bb78",
+    "createdAt": "2026-04-30T06:48:05.415Z",
+    "updatedAt": "2026-04-30T06:48:05.415Z"
+  },
+  {
+    "name": "jaj",
+    "email": "jaja123@gmail.com",
+    "password": "$2b$10$yDN76SPL7dxHtOPZCzEMkO6iyIJBRcgrGM3FcnuWObjJ9QKO7XjIe",
+    "role": "student",
+    "isActive": true,
+    "_id": "7292f3bd-6357-4159-b5db-26bd3d0b8d65",
+    "createdAt": "2026-04-30T06:50:49.963Z",
+    "updatedAt": "2026-04-30T06:50:49.963Z"
+  },
+  {
+    "name": "santhosh",
+    "email": "san@gmail.com",
+    "password": "$2b$10$aiQ4TEIZbjtUviJOMpb4QeZdgiZTZdJ/32olwR1IdKXlqeMz0725q",
+    "role": "student",
+    "_id": "c00bec32-9a69-4669-a861-4b278ad42ee5",
+    "createdAt": "2026-04-30T11:09:31.133Z",
+    "updatedAt": "2026-04-30T11:09:31.133Z"
+  },
+  {
+    "name": "rat",
+    "email": "rat@gmail.com",
+    "password": "$2b$10$mQfHxtyOc08d7yy9R1uVy.zNmLi6uluWqtEo5ypkTkUVwYv3BnpA.",
+    "role": "student",
+    "_id": "cddfce3f-df5b-4e03-acac-2e847740998c",
+    "createdAt": "2026-04-30T11:12:39.012Z",
+    "updatedAt": "2026-04-30T11:12:39.012Z"
+  }
+]
